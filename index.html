@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8">
+    <title>ToDo Liste + Pomodoro Timer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <canvas id="leaves-canvas"></canvas>
+
+    <!-- Theme Toggle Button -->
+    <button id="theme-toggle">☀️ / 🌙</button>
+
+    <div id="app-wrapper">
+      <div class="fade-in delay-1" id="pomodoro-container">
+        <div class="circle fade-in delay-2">
+          <div class="timer-display">
+            <span id="minutes">25</span>:<span id="seconds">00</span>
+          </div>
+          <div class="timer-buttons fade-in delay-3">
+            <button id="start-btn">Start</button>
+            <button id="stop-btn">Stop</button>
+            <button id="reset-btn">Reset</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="fade-in delay-1" id="todo-container">
+        <div id="header">
+          <h1 class="fade-in delay-2">To Do Liste</h1>
+        </div>
+
+        <div id="todo-form">
+          <input class="fade-in delay-2"
+            type="text"
+            id="input-box"
+            placeholder="Aufgabe..."
+          />
+          <button class="fade-in delay-2" id="input-button">+</button>
+        </div>
+
+        <h2 class="fade-in delay-2">Aufgaben</h2>
+        <ul id="list-container"></ul>
+        <hr>
+
+        <div class="counter-container">
+          <div class="fade-in delay-2" id="task-counters">
+            Fertig: <span id="completed-counter">0</span> | Zu erledigen:
+            <span id="uncompleted-counter">0</span>
+          </div>
+        </div>
+      </div>
+
+      <div id="potion-container">
+        <div class="potion">
+          <div class="liquid" id="potion-liquid"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
